@@ -1,0 +1,201 @@
+PT ID,First Name,Last Name,Email,Company,Lead Source,Lead Status,Demo Requested On,First Human Reply
+PT-00Q000002049,David,Benali,david.benali@vorstrao.example,Vorstrao,Web,Closed - Not Converted,2026-11-27,2026-11-28
+PT-00Q000002060,Arjun,Garcia,arjun.garcia@istdexa.example,Istdexa,Web,Closed - Not Converted,2026-08-20,
+PT-00Q000002067,Jonas,Novak,jonas.novak@urbzura.example,Urbzura,Web,Closed - Not Converted,2026-07-12,
+PT-00Q000002070,Arjun,Lambert,arjun.lambert@quinimax.example,Quinimax,Web,Closed - Not Converted,2026-06-16,2026-06-16
+PT-00Q000002089,Anna,Costa,anna.costa@fenfera.example,Fenfera,Web,Closed - Not Converted,2026-06-13,2026-06-15
+PT-00Q000002124,Félix,Müller,felix.muller@istmekois.example,Istmekois,Web,Closed - Not Converted,2026-09-09,2026-09-09
+PT-00Q000002236,Lucas,Bernard,lucas.bernard@nextolo.example,Nextolo,Web,Closed - Not Converted,2026-06-11,2026-06-11
+PT-00Q000002248,Lucas,Perrin,lucas.perrin@solloriao.example,Solloriao,Web,Closed - Not Converted,2026-09-09,2026-09-10
+PT-00Q000002291,Omar,Roche,omar.roche@karvenais.example,Karvenais,Web,Closed - Not Converted,2026-10-11,2026-10-11
+PT-00Q000002321,Thomas,Dupont,thomas.dupont@ulmmorao.example,Ulmmorao,Web,Open - Not Contacted,2026-09-19,2026-09-21
+PT-00Q000002330,Simon,Schneider,simon.schneider@tavstra.example,Tavstra,Web,Working - Contacted,2026-11-30,
+PT-00Q000002350,Nadia,Olsen,nadia.olsen@mirnimao.example,Mirnimao,Web,Open - Not Contacted,2026-10-29,2026-10-30
+PT-00Q000002360,Anna,Nguyen,anna.nguyen@quiloriao.example,Quiloriao,Web,Closed - Not Converted,2026-09-23,2026-09-24
+PT-00Q000002371,Pauline,Faure,pauline.faure@gorvenax.example,Gorvenax,Web,Open - Not Contacted,2026-08-14,2026-08-15
+PT-00Q000002390,Félix,Fontaine,felix.fontaine@pratolo.example,Pratolo,Web,Working - Contacted,2026-11-06,2026-11-14
+PT-00Q000002407,Julien,Roche,julien.roche@istfera.example,Istfera,Web,Closed - Not Converted,2026-07-14,
+PT-00Q000002465,Zoé,Rossi,zoe.rossi@istdexax.example,Istdexax,Web,Working - Contacted,2026-12-11,2026-12-12
+PT-00Q000002483,Hugo,Dumont,hugo.dumont@oridexax.example,Oridexax,Web,Closed - Not Converted,2026-08-28,2026-08-31
+PT-00Q000002513,Chloé,Fontaine,chloe.fontaine@ulmdexa.example,Ulmdexa,Web,Closed - Not Converted,2026-09-06,
+PT-00Q000002540,Léa,Haddad,lea.haddad@drutolo.example,Drutolo,Web,Closed - Not Converted,2026-09-08,2026-09-09
+PT-00Q000002552,Priya,Dumont,priya.dumont@rudlinax.example,Rudlinax,Web,Closed - Not Converted,2026-08-13,2026-08-13
+PT-00Q000002578,Marie,Novak,marie.novak@seldexais.example,Seldexais,Web,Working - Contacted,2026-09-23,2026-10-01
+PT-00Q000002591,Simone,Nguyen,simone.nguyen@norferao.example,Norferao,Web,Open - Not Contacted,2026-12-18,2026-12-19
+PT-00Q000002594,Simon,Rossi,simon.rossi@rudmorao.example,Rudmorao,Web,Open - Not Contacted,2026-11-09,2026-11-10
+PT-00Q000002612,Elena,Laurent,elena.laurent@torvenax.example,Torvenax,Web,Open - Not Contacted,2026-12-18,2026-12-18
+PT-00Q000002622,Pauline,Janssen,pauline.janssen@mirvenax.example,Mirvenax,Web,Open - Not Contacted,2026-11-03,2026-11-04
+PT-00Q000002643,Priya,Mercier,priya.mercier@yarcosax.example,Yarcosax,Web,Open - Not Contacted,2026-11-26,2026-11-27
+PT-00Q000002674,Hélène,Dupont,helene.dupont@vilfera.example,Vilfera,Web,Closed - Not Converted,2026-08-14,2026-08-15
+PT-00Q000002691,Lucas,Müller,lucas.muller@lorrion.example,Lorrion,Web,Closed - Not Converted,2026-07-02,2026-07-06
+PT-00Q000002694,Laura,Costa,laura.costa@istvanta.example,Istvanta,Web,Working - Contacted,2026-09-21,2026-09-21
+PT-00Q000002722,Paul,Weber,paul.weber@firvenais.example,Firvenais,Web,Open - Not Contacted,2026-10-04,2026-10-05
+PT-00Q000002734,Léa,Nguyen,lea.nguyen@fentolox.example,Fentolox,Web,Closed - Not Converted,2026-08-23,2026-08-23
+PT-00Q000002754,Omar,Schneider,omar.schneider@zenloriax.example,Zenloriax,Web,Open - Not Contacted,2026-10-26,2026-10-27
+PT-00Q000002788,Pauline,Petit,pauline.petit@lorfera.example,Lorfera,Web,Closed - Not Converted,2026-06-21,2026-06-22
+PT-00Q000002806,Marine,Dupont,marine.dupont@moncosais.example,Moncosais,Web,Closed - Not Converted,2026-10-03,
+PT-00Q000002819,David,Martin,david.martin@torcosa.example,Torcosa,Web,Closed - Not Converted,2026-11-02,2026-11-07
+PT-00Q000002844,Pauline,Fontaine,pauline.fontaine@arizurax.example,Arizurax,Web,Closed - Not Converted,2026-06-09,2026-06-09
+PT-00Q000002849,Simon,Bernard,simon.bernard@norstra.example,Norstra,Web,Closed - Not Converted,2026-09-07,2026-09-09
+PT-00Q000002860,Mateo,Laurent,mateo.laurent@ravtivao.example,Ravtivao,Web,Closed - Not Converted,2026-09-29,2026-09-29
+PT-00Q000002863,Sofia,Weber,sofia.weber@fenpexao.example,Fenpexao,Web,Closed - Not Converted,2026-10-04,2026-10-05
+PT-00Q000002931,Paul,Marchand,paul.marchand@karvenais.example,Karvenais,Web,Open - Not Contacted,2026-12-06,2026-12-07
+PT-00Q000002937,Paul,Laurent,paul.laurent@corloria.example,Corloria,Web,Working - Contacted,2026-12-06,2026-12-06
+PT-00Q000002943,Paul,Martin,paul.martin@osknima.example,Osknima,Web,Working - Contacted,2026-10-31,2026-10-31
+PT-00Q000002948,Julien,Dumont,julien.dumont@nallinao.example,Nallinao,Web,Working - Contacted,2026-11-15,2026-11-16
+PT-00Q000002956,Thomas,Marchand,info@ventolo.example,Ventolo,Web,Working - Contacted,2026-08-28,2026-08-31
+PT-00Q000003008,Anna,Nguyen,anna.nguyen@tavpexa.example,Tavpexa,Web,Working - Contacted,2026-12-03,2026-12-04
+PT-00Q000003042,Simone,Garcia,simone.garcia@triferao.example,Triferao,Web,Closed - Not Converted,2026-08-08,
+PT-00Q000003089,Lucas,Petit,info@zenloriao.example,Zenloriao,Web,Open - Not Contacted,2026-11-29,2026-11-30
+PT-00Q000003104,Thomas,Dupont,info@nalpexao.example,Nalpexao,Web,Working - Contacted,2026-10-23,2026-10-25
+PT-00Q000003112,Nadia,Garcia,nadia.garcia@nexcosais.example,Nexcosais,Web,Closed - Not Converted,2026-09-14,2026-09-15
+PT-00Q000003172,Laura,Lefèvre,laura.lefevre@ulmcosa.example,Ulmcosa,Web,Closed - Not Converted,2026-09-09,
+PT-00Q000003178,Omar,Laurent,info@cornimao.example,Cornimao,Web,Closed - Not Converted,2026-09-10,
+PT-00Q000003213,Mateo,Olsen,mateo.olsen@corrion.example,Corrion,Web,Closed - Not Converted,2026-07-17,2026-07-21
+PT-00Q000003231,Arjun,Garcia,info@halvantais.example,Halvantais,Web,Working - Contacted,2026-12-03,2026-12-08
+PT-00Q000003234,Julien,Marchand,julien.marchand@yarmora.example,Yarmora,Web,Closed - Not Converted,2026-06-19,2026-06-22
+PT-00Q000003268,Priya,Martin,priya.martin@kelpexais.example,Kelpexais,Web,Open - Not Contacted,2026-06-26,
+PT-00Q000003272,Priya,Schneider,priya.schneider@calferax.example,Calferax,Web,Working - Contacted,2026-12-16,2026-12-17
+PT-00Q000003301,Jonas,Lambert,jonas.lambert@arimorax.example,Arimorax,Web,Closed - Not Converted,2026-09-15,
+PT-00Q000003351,Elena,Dupont,elena.dupont@quiferais.example,Quiferais,Web,Closed - Not Converted,2026-09-11,2026-09-16
+PT-00Q000003366,David,Silva,david.silva@firtoloo.example,Firtoloo,Web,Open - Not Contacted,2026-12-17,2026-12-18
+PT-00Q000003419,Inès,Lefèvre,ines.lefevre@ulmcosa.example,Ulmcosa,Web,Closed - Not Converted,2026-08-05,2026-08-06
+PT-00Q000003430,Anna,Lambert,anna.lambert@balcosa.example,Balcosa,Web,Closed - Not Converted,2026-12-16,2026-12-16
+PT-00Q000003462,David,Bernard,david.bernard@prapexax.example,Prapexax,Web,Closed - Not Converted,2026-11-06,2026-11-07
+PT-00Q000003485,Omar,Rossi,omar.rossi@pellina.example,Pellina,Web,Closed - Not Converted,2026-10-06,2026-10-07
+PT-00Q000003493,Julien,Perrin,julien.perrin@oskpexax.example,Oskpexax,Web,Open - Not Contacted,2026-11-19,2026-11-20
+PT-00Q000003500,Thomas,Nguyen,thomas.nguyen@tavtivais.example,Tavtivais,Web,Working - Contacted,2026-11-05,2026-11-06
+PT-00Q000003557,Inès,Novak,ines.novak@junvenais.example,Junvenais,Web,Closed - Not Converted,2026-08-30,2026-08-31
+PT-00Q000003595,Anna,Novak,anna.novak@lumloria.example,Lumloria,Web,Open - Not Contacted,2026-07-01,2026-07-01
+PT-00Q000003609,Pauline,Bernard,pauline.bernard@hulferais.example,Hulferais,Web,Closed - Not Converted,2026-08-13,2026-08-13
+PT-00Q000003612,Simone,Schneider,simone.schneider@bexvanta.example,Bexvanta,Web,Closed - Not Converted,2026-09-13,2026-09-14
+PT-00Q000003646,Lucas,Rossi,lucas.rossi@tritiva.example,Tritiva,Web,Working - Contacted,2026-10-26,2026-10-27
+PT-00Q000003657,Inès,Benali,ines.benali@corzura.example,Corzura,Web,Closed - Not Converted,2026-07-23,2026-07-23
+PT-00Q000003673,Priya,Roche,priya.roche@quiferais.example,Quiferais,Web,Open - Not Contacted,2026-12-06,2026-12-07
+PT-00Q000003677,Clara,Petit,clara.petit@pravenao.example,Pravenao,Web,Closed - Not Converted,2026-06-18,2026-06-18
+PT-00Q000003681,Simon,Petit,simon.petit@wexnimao.example,Wexnimao,Web,Working - Contacted,2026-12-10,2026-12-10
+PT-00Q000003698,Simone,Weber,simone.weber@nalvantax.example,Nalvantax,Web,Working - Contacted,2026-11-17,2026-11-17
+PT-00Q000003742,Thomas,Bernard,thomas.bernard@solmekox.example,Solmekox,Web,Closed - Not Converted,2026-07-26,2026-07-27
+PT-00Q000003754,Paul,Schmidt,paul.schmidt@hulcosao.example,Hulcosao,Web,Working - Contacted,2026-11-28,2026-11-30
+PT-00Q000003782,Julie,Faure,julie.faure@villoriao.example,Villoriao,Web,Closed - Not Converted,2026-11-14,2026-11-15
+PT-00Q000003854,Sofia,Benali,sofia.benali@nalloriais.example,Nalloriais,Web,Working - Contacted,2026-09-30,2026-10-04
+PT-00Q000003891,Simone,Janssen,simone.janssen@ulmpexa.example,Ulmpexa,Web,Closed - Not Converted,2026-07-11,2026-07-12
+PT-00Q000003916,Nadia,Janssen,nadia.janssen@torvenax.example,Torvenax,Web,Open - Not Contacted,2026-11-19,2026-11-20
+PT-00Q000003924,Clara,Roche,clara.roche@nortivais.example,Nortivais,Web,Working - Contacted,2026-11-15,2026-11-16
+PT-00Q000003935,Julien,Schmidt,julien.schmidt@quivantax.example,Quivantax,Web,Open - Not Contacted,2026-10-12,2026-10-13
+PT-00Q000003966,Clara,Lefèvre,clara.lefevre@solpexax.example,Solpexax,Web,Open - Not Contacted,2026-11-04,2026-11-05
+PT-00Q000003981,Lucas,Lambert,lucas.lambert@mirvenais.example,Mirvenais,Web,Working - Contacted,2026-07-09,2026-07-10
+PT-00Q000003991,Clara,Benali,clara.benali@tritolois.example,Tritolois,Web,Open - Not Contacted,2026-11-06,2026-11-11
+PT-00Q000004007,Arjun,Lefèvre,arjun.lefevre@dorvenao.example,Dorvenao,Web,Closed - Not Converted,2026-06-29,2026-06-30
+PT-00Q000004019,Priya,Silva,priya.silva@karfera.example,Karfera,Web,Closed - Not Converted,2026-09-24,2026-09-25
+PT-00Q000004074,Zoé,Garcia,zoe.garcia@fenvena.example,Fenvena,Web,Closed - Not Converted,2026-09-14,2026-09-14
+PT-00Q000004090,Hélène,Moreau,helene.moreau@halstrao.example,Halstrao,Web,Closed - Not Converted,2026-10-02,
+PT-00Q000004145,Jonas,Marchand,jonas.marchand@kelzura.example,Kelzura,Web,Closed - Not Converted,2026-11-27,2026-11-30
+PT-00Q000004153,Zoé,Dumont,zoe.dumont@nalrion.example,Nalrion,Web,Closed - Not Converted,2026-11-11,2026-11-11
+PT-00Q000004206,Elena,Laurent,elena.laurent@keldexa.example,Keldexa,Web,Working - Contacted,2026-10-29,2026-10-30
+PT-00Q000004217,Julie,Novak,julie.novak@pelvenais.example,Pelvenais,Web,Closed - Not Converted,2026-09-16,2026-09-17
+PT-00Q000004221,Chloé,Lefèvre,chloe.lefevre@rudriono.example,Rudriono,Web,Open - Not Contacted,2026-07-30,2026-07-31
+PT-00Q000004235,Julie,Marchand,julie.marchand@selstrax.example,Selstrax,Web,Closed - Not Converted,2026-10-05,2026-10-06
+PT-00Q000004240,Elena,Novak,elena.novak@wexrionis.example,Wexrionis,Web,Closed - Not Converted,2026-08-29,2026-09-07
+PT-00Q000004286,Chloé,Costa,chloe.costa@wexvantais.example,Wexvantais,Web,Open - Not Contacted,2026-12-03,2026-12-11
+PT-00Q000004307,Arjun,Moreau,arjun.moreau@monmorao.example,Monmorao,Web,Working - Contacted,2026-11-02,2026-11-03
+PT-00Q000004333,Chloé,Fontaine,chloe.fontaine@oskdexa.example,Oskdexa,Web,Closed - Not Converted,2026-07-08,2026-07-10
+PT-00Q000004349,Arjun,Schneider,arjun.schneider@ulmcosa.example,Ulmcosa,Web,Working - Contacted,2026-11-08,2026-11-15
+PT-00Q000004367,Mateo,Perrin,mateo.perrin@triferax.example,Triferax,Web,Closed - Not Converted,2026-07-18,
+PT-00Q000004382,Anna,Kumar,anna.kumar@sigtoloo.example,Sigtoloo,Web,Closed - Not Converted,2026-07-25,2026-07-28
+PT-00Q000004396,Sofia,Dumont,sofia.dumont@torvanta.example,Torvanta,Web,Open - Not Contacted,2026-11-03,2026-11-03
+PT-00Q000004408,David,Fontaine,david.fontaine@kelvenais.example,Kelvenais,Web,Working - Contacted,2026-12-15,2026-12-15
+PT-00Q000004455,Marine,Garcia,marine.garcia@vilnima.example,Vilnima,Web,Closed - Not Converted,2026-06-08,2026-06-08
+PT-00Q000004472,Léa,Dupont,lea.dupont@halvenao.example,Halvenao,Web,Working - Contacted,2026-12-16,2026-12-17
+PT-00Q000004477,Marie,Haddad,marie.haddad@urbdexais.example,Urbdexais,Web,Closed - Not Converted,2026-10-25,2026-10-25
+PT-00Q000004518,Lucas,Fontaine,lucas.fontaine@zenzurax.example,Zenzurax,Web,Open - Not Contacted,2026-11-01,2026-11-01
+PT-00Q000004527,Sofia,Müller,sofia.muller@monloria.example,Monloria,Web,Closed - Not Converted,2026-06-11,2026-06-19
+PT-00Q000004556,Karim,Costa,karim.costa@tavvenais.example,Tavvenais,Web,Closed - Not Converted,2026-08-06,2026-08-07
+PT-00Q000004583,Julien,Mercier,julien.mercier@bexdexax.example,Bexdexax,Web,Working - Contacted,2026-10-26,
+PT-00Q000004595,Omar,Olsen,omar.olsen@ulmrion.example,Ulmrion,Web,Closed - Not Converted,2026-08-14,2026-08-15
+PT-00Q000004614,Zoé,Costa,zoe.costa@oristrax.example,Oristrax,Web,Closed - Not Converted,2026-06-25,
+PT-00Q000004626,Nadia,Schmidt,nadia.schmidt@solstrax.example,Solstrax,Web,Closed - Not Converted,2026-12-03,2026-12-03
+PT-00Q000004629,Julien,Roche,julien.roche@norpexais.example,Norpexais,Web,Closed - Not Converted,2026-08-25,
+PT-00Q000004634,Arjun,Moreau,arjun.moreau@karzurais.example,Karzurais,Web,Closed - Not Converted,2026-07-12,2026-07-12
+PT-00Q000004637,Hélène,Weber,helene.weber@kelriono.example,Kelriono,Web,Working - Contacted,2026-10-09,2026-10-09
+PT-00Q000004647,Paul,Müller,paul.muller@peltiva.example,Peltiva,Web,Closed - Not Converted,2026-08-08,2026-08-15
+PT-00Q000004651,Omar,Fontaine,omar.fontaine@arifera.example,Arifera,Web,Open - Not Contacted,2026-12-21,2026-12-22
+PT-00Q000004678,Léa,Laurent,lea.laurent@selzura.example,Selzura,Web,Open - Not Contacted,2026-11-18,2026-11-19
+PT-00Q000004731,Paul,Moreau,paul.moreau@zenloriais.example,Zenloriais,Web,Closed - Not Converted,2026-10-28,2026-10-29
+PT-00Q000004750,Clara,Lefèvre,clara.lefevre@vilmekois.example,Vilmekois,Web,Closed - Not Converted,2026-11-06,2026-11-15
+PT-00Q000004771,Nadia,Novak,nadia.novak@lumlina.example,Lumlina,Web,Closed - Not Converted,2026-12-20,2026-12-21
+PT-00Q000004775,Nadia,Mercier,nadia.mercier@lornima.example,Lornima,Web,Closed - Not Converted,2026-08-29,2026-08-30
+PT-00Q000004778,Laura,Marchand,laura.marchand@kardexax.example,Kardexax,Web,Open - Not Contacted,2026-11-04,2026-11-04
+PT-00Q000004803,Arjun,Mercier,arjun.mercier@tortolois.example,Tortolois,Web,Closed - Not Converted,2026-08-02,2026-08-11
+PT-00Q000004836,Lucas,Fontaine,lucas.fontaine@tavvantax.example,Tavvantax,Web,Working - Contacted,2026-12-06,2026-12-07
+PT-00Q000004862,Léa,Mercier,lea.mercier@dorrionis.example,Dorrionis,Web,Open - Not Contacted,2026-12-11,2026-12-13
+PT-00Q000004865,Chloé,Novak,chloe.novak@monferais.example,Monferais,Web,Closed - Not Converted,2026-09-18,2026-09-20
+PT-00Q000004873,Julie,Nguyen,julie.nguyen@calmorais.example,Calmorais,Web,Closed - Not Converted,2026-10-03,2026-10-13
+PT-00Q000004898,Priya,Martin,priya.martin@karmekoo.example,Karmekoo,Web,Closed - Not Converted,2026-06-08,2026-06-09
+PT-00Q000004946,Arjun,Garcia,arjun.garcia@istmora.example,Istmora,Web,Closed - Not Converted,2026-10-15,2026-10-16
+PT-00Q000005016,Hugo,Silva,hugo.silva@juncosais.example,Juncosais,Web,Closed - Not Converted,2026-11-26,2026-11-26
+PT-00Q000005036,Lucas,Lambert,lucas.lambert@pellinais.example,Pellinais,Web,Working - Contacted,2026-12-02,
+PT-00Q000005059,David,Lefèvre,info@norrion.example,Norrion,Web,Closed - Not Converted,2026-10-04,2026-10-04
+PT-00Q000005077,Karim,Martin,karim.martin@solloriax.example,Solloriax,Web,Closed - Not Converted,2026-11-03,2026-11-03
+PT-00Q000005166,Anna,Janssen,anna.janssen@aririonis.example,Aririonis,Web,Closed - Not Converted,2026-07-19,2026-07-26
+PT-00Q000005178,Jonas,Roche,jonas.roche@trimekoo.example,Trimekoo,Web,Closed - Not Converted,2026-09-08,2026-09-08
+PT-00Q000005222,Félix,Janssen,felix.janssen@juntolois.example,Juntolois,Web,Closed - Not Converted,2026-10-08,2026-10-13
+PT-00Q000005231,Priya,Müller,priya.muller@rudferais.example,Rudferais,Web,Closed - Not Converted,2026-06-15,2026-06-15
+PT-00Q000005262,Clara,Nguyen,clara.nguyen@ventolo.example,Ventolo,Web,Working - Contacted,2026-11-28,2026-11-30
+PT-00Q000005289,Omar,Dumont,omar.dumont@nexzura.example,Nexzura,Web,Working - Contacted,2026-12-19,
+PT-00Q000005296,Zoé,Benali,zoe.benali@arifera.example,Arifera,Web,Working - Contacted,2026-09-27,2026-09-28
+PT-00Q000005320,Simon,Fontaine,simon.fontaine@jovpexao.example,Jovpexao,Web,Closed - Not Converted,2026-10-12,2026-10-13
+PT-00Q000005327,Félix,Silva,felix.silva@quistrais.example,Quistrais,Web,Working - Contacted,2026-11-13,2026-11-13
+PT-00Q000005345,Léa,Marchand,lea.marchand@eldtiva.example,Eldtiva,Web,Working - Contacted,2026-10-28,2026-10-29
+PT-00Q000005415,David,Marchand,david.marchand@oskdexao.example,Oskdexao,Web,Closed - Not Converted,2026-10-29,2026-10-30
+PT-00Q000005428,Julie,Benali,julie.benali@orimekox.example,Orimekox,Web,Closed - Not Converted,2026-06-30,2026-06-30
+PT-00Q000005456,Lucas,Dumont,lucas.dumont@jovzurax.example,Jovzurax,Web,Closed - Not Converted,2026-07-28,2026-07-28
+PT-00Q000005465,Pauline,Faure,pauline.faure@galvantao.example,Galvantao,Web,Working - Contacted,2026-12-19,2026-12-19
+PT-00Q000005504,Anna,Roche,anna.roche@arimorax.example,Arimorax,Web,Closed - Not Converted,2026-08-15,2026-08-21
+PT-00Q000005516,Léa,Weber,lea.weber@prastra.example,Prastra,Web,Closed - Not Converted,2026-08-30,2026-08-31
+PT-00Q000005538,Nadia,Petit,nadia.petit@nalstra.example,Nalstra,Web,Open - Not Contacted,2026-07-01,2026-07-02
+PT-00Q000005564,Félix,Costa,felix.costa@hulmekoo.example,Hulmekoo,Web,Open - Not Contacted,2026-10-31,2026-11-09
+PT-00Q000005572,Hélène,Faure,helene.faure@yarmora.example,Yarmora,Web,Closed - Not Converted,2026-07-15,2026-07-22
+PT-00Q000005577,Julien,Schmidt,julien.schmidt@rudvenao.example,Rudvenao,Web,Closed - Not Converted,2026-07-31,2026-08-05
+PT-00Q000005587,Hélène,Petit,helene.petit@junloria.example,Junloria,Web,Closed - Not Converted,2026-10-18,
+PT-00Q000005636,Priya,Moreau,priya.moreau@norcosao.example,Norcosao,Web,Open - Not Contacted,2026-08-22,2026-08-24
+PT-00Q000005649,Félix,Garcia,felix.garcia@gortoloo.example,Gortoloo,Web,Closed - Not Converted,2026-06-12,2026-06-17
+PT-00Q000005652,Karim,Marchand,karim.marchand@venvenao.example,Venvenao,Web,Closed - Not Converted,2026-08-25,2026-08-26
+PT-00Q000005688,Priya,Lambert,priya.lambert@pelzurao.example,Pelzurao,Web,Open - Not Contacted,2026-11-18,2026-11-19
+PT-00Q000005693,Simon,Benali,simon.benali@pralina.example,Pralina,Web,Closed - Not Converted,2026-06-10,2026-06-11
+PT-00Q000005697,Nadia,Haddad,nadia.haddad@pelrionx.example,Pelrionx,Web,Closed - Not Converted,2026-09-05,2026-09-09
+PT-00Q000005715,Sofia,Benali,sofia.benali@sigferao.example,Sigferao,Web,Open - Not Contacted,2026-12-07,2026-12-08
+PT-00Q000005726,Jonas,Janssen,jonas.janssen@wexvantax.example,Wexvantax,Web,Closed - Not Converted,2026-06-29,
+PT-00Q000005739,Inès,Nguyen,ines.nguyen@vorloria.example,Vorloria,Web,Closed - Not Converted,2026-08-20,2026-08-25
+PT-00Q000005768,Priya,Olsen,priya.olsen@monvenao.example,Monvenao,Web,Closed - Not Converted,2026-09-07,2026-09-08
+PT-00Q000005782,Mateo,Martin,info@kelferais.example,Kelferais,Web,Closed - Not Converted,2026-10-16,2026-10-19
+PT-00Q000005822,David,Weber,info@triloria.example,Triloria,Web,Closed - Not Converted,2026-06-30,
+PT-00Q000005847,Jonas,Silva,info@quifera.example,Quifera,Web,Closed - Not Converted,2026-11-02,
+PT-00Q000005850,Félix,Haddad,info@firtivax.example,Firtivax,Web,Working - Contacted,2026-07-21,2026-07-21
+PT-00Q000005859,Hugo,Petit,info@galfera.example,Galfera,Web,Closed - Not Converted,2026-09-04,2026-09-06
+PT-00Q000005871,Inès,Fontaine,info@kelpexa.example,Kelpexa,Web,Closed - Not Converted,2026-07-06,2026-07-07
+PT-00Q000005891,Anna,Cotsa,anna.costa@oskmorais.example,Oskmorais,Web,Working - Contacted,2026-10-23,2026-11-03
+PT-00Q000005906,Julie,Marchand,JULIE.MARCHAND@SELSTRAX.EXAMPLE,Selstrax,Web,Working - Contacted,2026-10-31,2026-11-09
+PT-00Q000005913,Marie,Olsen,MARIE.OLSEN@GALZURA.EXAMPLE,Galzura,Web,Closed - Not Converted,2026-09-14,2026-09-14
+PT-00Q000005925,Chloé,Weber,CHLOE.WEBER@JOVSTRAIS.EXAMPLE,Jovstrais,Web,Closed - Not Converted,2026-11-18,2026-11-21
+PT-00Q000005932,Nadia,Haddad,nadia.haddad0@mail.example,Halzurao,Web,Closed - Not Converted,2026-07-26,2026-07-27
+PT-00Q000005942,Lea,Schmidt,lea.schmidt+demo@drucosa.example,Drucosa,Web,Open - Not Contacted,2026-11-11,
+PT-00Q000005952,Marine,Nguyen,marine.nguyen5@mail.example,Calcosa,Web,Working - Contacted,2026-12-04,2026-12-06
+PT-00Q000005996,Arjun,Silva,arjun.silva39@mail.example,Tavmeko,Web,Working - Contacted,2026-12-17,2026-12-18
+PT-00Q000006005,Marie,Bernard,MARIE.BERNARD@ZENDEXA.EXAMPLE,Zendexa,Web,Open - Not Contacted,2026-12-21,2026-12-21
+PT-00Q000006021,David,Bernard,DAVID.BERNARD@PRAPEXAX.EXAMPLE,Prapexax,Web,Working - Contacted,2026-11-09,2026-11-10
+PT-00Q000006026,Sofia,Haddad,SOFIA.HADDAD@LORLINAX.EXAMPLE,Lorlinax,Web,Closed - Not Converted,2026-06-26,2026-06-28
+PT-00Q000006029,Nadia,Rossi,nadia.rossi+demo@aricosax.example,Aricosax,Web,Closed - Not Converted,2026-10-03,2026-10-03
+PT-00Q000006047,Jonas,Benali,JONAS.BENALI@BEXZURAO.EXAMPLE,Bexzurao,Web,Working - Contacted,2026-11-10,2026-11-10
+PT-00Q000006058,Marie,Haddad,marie.haddad54@mail.example,Ulmnima,Web,Working - Contacted,2026-11-30,2026-12-01
+PT-00Q000006066,Simone,Petit,SIMONE.PETIT@VENTOLO.EXAMPLE,Ventolo,Web,Closed - Not Converted,2026-09-13,2026-09-14
+PT-00Q000006074,Ines,Roche,INES.ROCHE@BEXMORAO.EXAMPLE,Bexmorao,Web,Open - Not Contacted,2026-12-16,
+PT-00Q000006083,Chloe,Lambert,CHLOE.LAMBERT@VILTIVAIS.EXAMPLE,Viltivais,Web,Closed - Not Converted,2026-11-28,2026-11-30
+PT-00Q000006090,Chloé,Cotsa,chole.costa@levzurax.example,Levzurax,Web,Closed - Not Converted,2026-09-06,2026-09-07
+PT-00Q000006097,Nadia,Oslen,nadiao.lsen@mirnimao.example,Mirnimao,Web,Closed - Not Converted,2026-11-13,
+PT-00Q000006112,Anna,Roche,anna.roche2@mail.example,Pralina,Web,Closed - Not Converted,2026-09-02,2026-09-02
+PT-00Q000006115,Lucas,Novak,lucas.novak+demo@yarvanta.example,Yarvanta,Web,Open - Not Contacted,2026-06-26,2026-06-26
+PT-00Q000006119,Laura,Muller,LAURA.MULLER@RAVLINAX.EXAMPLE,Ravlinax,Web,Open - Not Contacted,2026-12-07,2026-12-08
+PT-00Q000006124,Simone,Roche,SIMONE.ROCHE@JOVMORAO.EXAMPLE,Jovmorao,Web,Closed - Not Converted,2026-10-03,2026-10-03
+PT-00Q000006127,Zoé,Bernard,ZOE.BERNARD@KARCOSAIS.EXAMPLE,Karcosais,Web,Closed - Not Converted,2026-09-03,2026-09-04
+PT-00Q000006130,Omar,Dumont,OMAR.DUMONT@LUMFERA.EXAMPLE,Lumfera,Web,Closed - Not Converted,2026-08-21,2026-08-30

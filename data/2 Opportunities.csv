@@ -1,0 +1,259 @@
+PT ID,Account PT ID,Opportunity Name,Type,Stage,Amount,Close Date,Last Buyer Contact,Contract End Date
+PT-006000006183,PT-001000001159,Pratolo new business,New Customer,Closed Won,3000,2026-02-09,2026-02-09,2027-02-09
+PT-006000006184,PT-001000001159,Pratolo renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-09,2026-12-20,
+PT-006000006192,PT-001000000092,Bexloria SAS new business,New Customer,Closed Won,172600,2026-02-01,2026-02-01,2027-02-01
+PT-006000006193,PT-001000000092,Bexloria SAS renewal,Existing Customer - Replacement,Negotiation/Review,130400,2027-02-01,2026-12-15,
+PT-006000006225,PT-001000001133,Pradexa new business,New Customer,Closed Won,3000,2025-12-01,2025-12-01,2026-12-01
+PT-006000006226,PT-001000001133,Pradexa renewal,Existing Customer - Replacement,Closed Won,3000,2026-12-01,2026-11-06,
+PT-006000006240,PT-001000000726,Levpexax new business,New Customer,Closed Won,3000,2026-02-06,2026-02-06,2027-02-06
+PT-006000006241,PT-001000000726,Levpexax renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-06,2026-12-21,
+PT-006000006251,PT-001000000215,Dornimax SAS new business,New Customer,Closed Won,10600,2026-01-28,2026-01-28,2027-01-28
+PT-006000006252,PT-001000000215,Dornimax SAS renewal,Existing Customer - Replacement,Negotiation/Review,20600,2027-01-28,2026-11-24,
+PT-006000006293,PT-001000001277,Rudvanta new business,New Customer,Closed Won,4800,2025-11-07,2025-11-07,2026-11-07
+PT-006000006294,PT-001000001277,Rudvanta renewal,Existing Customer - Replacement,Closed Won,3600,2026-11-07,2026-10-21,
+PT-006000006307,PT-001000000205,Dorferais new business,New Customer,Closed Won,10800,2025-12-27,2025-12-27,2026-12-27
+PT-006000006308,PT-001000000205,Dorferais renewal,Existing Customer - Replacement,Negotiation/Review,15400,2026-12-27,2026-11-11,
+PT-006000006336,PT-001000001203,Quitolo new business,New Customer,Closed Won,150500,2025-11-30,2025-11-30,2026-11-30
+PT-006000006359,PT-001000001151,Prastra Ltd new business,New Customer,Closed Won,65700,2025-12-03,2025-12-03,2026-12-03
+PT-006000006435,PT-001000000675,Kelcosais new business,New Customer,Closed Won,3000,2025-12-18,2025-12-18,2026-12-18
+PT-006000006436,PT-001000000675,Kelcosais renewal,Existing Customer - Replacement,Closed Lost,3000,2026-12-18,2026-12-12,
+PT-006000006451,PT-001000000055,Ballinais new business,New Customer,Closed Won,3000,2025-10-28,2025-10-28,2026-10-28
+PT-006000006452,PT-001000000055,Ballinais renewal,Existing Customer - Replacement,Closed Won,3000,2026-10-28,2026-10-07,
+PT-006000006485,PT-001000001593,Venrionis SAS new business,New Customer,Closed Won,15300,2026-02-17,2026-02-17,2027-02-17
+PT-006000006486,PT-001000001593,Venrionis SAS renewal,Existing Customer - Replacement,Negotiation/Review,21700,2027-02-17,2026-12-08,
+PT-006000006523,PT-001000001499,Trizurao new business,New Customer,Closed Won,3000,2025-11-28,2025-11-28,2026-11-28
+PT-006000006524,PT-001000001499,Trizurao renewal,Existing Customer - Replacement,Closed Won,3000,2026-11-28,2026-10-03,
+PT-006000006561,PT-001000000364,Firstra SAS new business,New Customer,Closed Won,3000,2026-01-09,2026-01-09,2027-01-09
+PT-006000006606,PT-001000000633,Karcosao SAS new business,New Customer,Closed Won,3700,2025-12-01,2025-12-01,2026-12-01
+PT-006000006607,PT-001000000633,Karcosao SAS renewal,Existing Customer - Replacement,Closed Won,5000,2026-12-01,2026-11-07,
+PT-006000006620,PT-001000001351,Sigvanta new business,New Customer,Closed Won,44600,2026-01-25,2026-01-25,2027-01-25
+PT-006000006621,PT-001000001154,Prastrax new business,New Customer,Closed Won,6500,2026-01-28,2026-01-28,2027-01-28
+PT-006000006622,PT-001000001154,Prastrax renewal,Existing Customer - Replacement,Negotiation/Review,3500,2027-01-28,2026-12-20,
+PT-006000006668,PT-001000001365,Solferax SAS new business,New Customer,Closed Won,3000,2025-11-27,2025-11-27,2026-11-27
+PT-006000006693,PT-001000001075,Oskpexax new business,New Customer,Closed Won,7900,2025-12-14,2025-12-14,2026-12-14
+PT-006000006694,PT-001000001075,Oskpexax renewal,Existing Customer - Replacement,Closed Won,8500,2026-12-14,2026-11-24,
+PT-006000006714,PT-001000000690,Kelpexa new business,New Customer,Closed Won,110900,2025-12-07,2025-12-07,2026-12-07
+PT-006000006715,PT-001000000690,Kelpexa renewal,Existing Customer - Replacement,Closed Won,95400,2026-12-07,2026-12-06,
+PT-006000006741,PT-001000000772,Lortolois GmbH new business,New Customer,Closed Won,22700,2025-11-27,2025-11-27,2026-11-27
+PT-006000006742,PT-001000000772,Lortolois GmbH renewal,Existing Customer - Replacement,Closed Won,12800,2026-11-27,2026-11-20,
+PT-006000006749,PT-001000001171,Quicosa new business,New Customer,Closed Won,8300,2026-01-05,2026-01-05,2027-01-05
+PT-006000006750,PT-001000001171,Quicosa renewal,Existing Customer - Replacement,Negotiation/Review,5000,2027-01-05,2026-11-22,
+PT-006000006791,PT-001000000081,Bexcosa new business,New Customer,Closed Won,11800,2026-02-17,2026-02-17,2027-02-17
+PT-006000006804,PT-001000000669,Karvena new business,New Customer,Closed Won,3000,2025-10-28,2025-10-28,2026-10-28
+PT-006000006805,PT-001000000669,Karvena renewal,Existing Customer - Replacement,Closed Won,3000,2026-10-28,2026-10-23,
+PT-006000006810,PT-001000000366,Firstrao GmbH new business,New Customer,Closed Won,15100,2025-11-24,2025-11-24,2026-11-24
+PT-006000006811,PT-001000000366,Firstrao GmbH renewal,Existing Customer - Replacement,Closed Lost,17300,2026-11-24,2026-11-13,
+PT-006000006838,PT-001000000506,Hulnimais new business,New Customer,Closed Won,4300,2026-01-17,2026-01-17,2027-01-17
+PT-006000006839,PT-001000000852,Mirvenax GmbH new business,New Customer,Closed Won,28400,2025-11-14,2025-11-14,2026-11-14
+PT-006000006840,PT-001000000852,Mirvenax GmbH renewal,Existing Customer - Replacement,Closed Won,14100,2026-11-14,2026-09-20,
+PT-006000006870,PT-001000001019,Norzurao new business,New Customer,Closed Won,173200,2025-11-20,2025-11-20,2026-11-20
+PT-006000006871,PT-001000001019,Norzurao renewal,Existing Customer - Replacement,Closed Won,103600,2026-11-20,2026-11-16,
+PT-006000006919,PT-001000000200,Dorcosao new business,New Customer,Closed Won,3000,2026-01-13,2026-01-13,2027-01-13
+PT-006000006992,PT-001000001731,Wexzura SAS new business,New Customer,Closed Won,3000,2025-11-27,2025-11-27,2026-11-27
+PT-006000006993,PT-001000001731,Wexzura SAS renewal,Existing Customer - Replacement,Closed Won,5300,2026-11-27,2026-11-19,
+PT-006000007099,PT-001000000521,Hulvenais SAS new business,New Customer,Closed Won,11600,2026-01-07,2026-01-07,2027-01-07
+PT-006000007100,PT-001000000521,Hulvenais SAS renewal,Existing Customer - Replacement,Negotiation/Review,8800,2027-01-07,2026-12-10,
+PT-006000007136,PT-001000001465,Torvenais SAS new business,New Customer,Closed Won,3000,2025-11-21,2025-11-21,2026-11-21
+PT-006000007137,PT-001000001465,Torvenais SAS renewal,Existing Customer - Replacement,Closed Won,3000,2026-11-21,2026-11-14,
+PT-006000007145,PT-001000001669,Vornima SAS new business,New Customer,Closed Won,28100,2026-01-12,2026-01-12,2027-01-12
+PT-006000007146,PT-001000001669,Vornima SAS renewal,Existing Customer - Replacement,Negotiation/Review,18000,2027-01-12,2026-11-16,
+PT-006000007162,PT-001000000598,Juncosais new business,New Customer,Closed Won,3000,2025-11-01,2025-11-01,2026-11-01
+PT-006000007163,PT-001000000598,Juncosais renewal,Existing Customer - Replacement,Closed Won,3000,2026-11-01,2026-10-28,
+PT-006000007194,PT-001000001613,Vilfera SAS new business,New Customer,Closed Won,16900,2026-01-13,2026-01-13,2027-01-13
+PT-006000007195,PT-001000001613,Vilfera SAS renewal,Existing Customer - Replacement,Negotiation/Review,10400,2027-01-13,2026-11-24,
+PT-006000007203,PT-001000001423,Tavvena new business,New Customer,Closed Won,3000,2026-02-09,2026-02-09,2027-02-09
+PT-006000007204,PT-001000001423,Tavvena renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-09,2026-12-20,
+PT-006000007271,PT-001000001732,Wexzurais new business,New Customer,Closed Won,20100,2026-02-07,2026-02-07,2027-02-07
+PT-006000007272,PT-001000001732,Wexzurais renewal,Existing Customer - Replacement,Negotiation/Review,15700,2027-02-07,2026-12-13,
+PT-006000007281,PT-001000000768,Lorstra new business,New Customer,Closed Won,3000,2025-10-26,2025-10-26,2026-10-26
+PT-006000007282,PT-001000000768,Lorstra renewal,Existing Customer - Replacement,Closed Won,3000,2026-10-26,2026-10-22,
+PT-006000007321,PT-001000001183,Quiloriais SL new business,New Customer,Closed Won,33900,2025-10-27,2025-10-27,2026-10-27
+PT-006000007322,PT-001000001183,Quiloriais SL renewal,Existing Customer - Replacement,Closed Lost,35400,2026-10-27,2026-10-13,
+PT-006000007337,PT-001000000694,Kelstra new business,New Customer,Closed Won,83700,2025-12-26,2025-12-26,2026-12-26
+PT-006000007409,PT-001000000481,Halvanta new business,New Customer,Closed Won,19600,2026-02-15,2026-02-15,2027-02-15
+PT-006000007410,PT-001000000481,Halvanta renewal,Existing Customer - Replacement,Negotiation/Review,14900,2027-02-15,2026-12-15,
+PT-006000007414,PT-001000001694,Wexcosao new business,New Customer,Closed Won,3000,2025-10-23,2025-10-23,2026-10-23
+PT-006000007415,PT-001000001694,Wexcosao renewal,Existing Customer - Replacement,Closed Won,3800,2026-10-23,2026-10-08,
+PT-006000007452,PT-001000000099,Bexnima new business,New Customer,Closed Won,28200,2025-12-11,2025-12-11,2026-12-11
+PT-006000007529,PT-001000001507,Ulmlina GmbH new business,New Customer,Closed Won,6000,2025-12-10,2025-12-10,2026-12-10
+PT-006000007530,PT-001000001507,Ulmlina GmbH renewal,Existing Customer - Replacement,Closed Won,7200,2026-12-10,2026-12-05,
+PT-006000007617,PT-001000001498,Trizura new business,New Customer,Closed Won,15400,2025-11-10,2025-11-10,2026-11-10
+PT-006000007619,PT-001000001530,Ulmtiva new business,New Customer,Closed Won,3000,2025-10-29,2025-10-29,2026-10-29
+PT-006000007651,PT-001000000572,Jovlinais GmbH new business,New Customer,Closed Won,3000,2025-11-02,2025-11-02,2026-11-02
+PT-006000007652,PT-001000000572,Jovlinais GmbH renewal,Existing Customer - Replacement,Closed Lost,3000,2026-11-02,2026-11-02,
+PT-006000007664,PT-001000000350,Firmekois new business,New Customer,Closed Won,47500,2025-12-07,2025-12-07,2026-12-07
+PT-006000007677,PT-001000001017,Norvena SAS new business,New Customer,Closed Won,3000,2026-02-12,2026-02-12,2027-02-12
+PT-006000007710,PT-001000001011,Nortoloo SAS new business,New Customer,Closed Won,74900,2026-01-06,2026-01-06,2027-01-06
+PT-006000007711,PT-001000001011,Nortoloo SAS renewal,Existing Customer - Replacement,Negotiation/Review,70300,2027-01-06,2026-12-19,
+PT-006000007745,PT-001000000252,Drustra SAS new business,New Customer,Closed Won,3000,2026-02-14,2026-02-14,2027-02-14
+PT-006000007746,PT-001000000252,Drustra SAS renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-14,2026-12-18,
+PT-006000007765,PT-001000000809,Lumtoloo new business,New Customer,Closed Won,9300,2026-01-02,2026-01-02,2027-01-02
+PT-006000007782,PT-001000000501,Hulloriao SL new business,New Customer,Closed Won,103700,2025-12-02,2025-12-02,2026-12-02
+PT-006000007783,PT-001000000501,Hulloriao SL renewal,Existing Customer - Replacement,Closed Won,71600,2026-12-02,2026-11-08,
+PT-006000007920,PT-001000001087,Oskzurax GmbH new business,New Customer,Closed Won,10600,2025-11-04,2025-11-04,2026-11-04
+PT-006000007921,PT-001000001087,Oskzurax GmbH renewal,Existing Customer - Replacement,Closed Won,19100,2026-11-04,2026-10-12,
+PT-006000007961,PT-001000001572,Urbzurao new business,New Customer,Closed Won,120000,2025-12-14,2025-12-14,2026-12-14
+PT-006000007962,PT-001000001976,URBZURAO renewal,Existing Customer - Replacement,Closed Won,71000,2026-12-14,2026-12-12,
+PT-006000007980,PT-001000000449,Gorzura GmbH new business,New Customer,Closed Won,10400,2025-10-25,2025-10-25,2026-10-25
+PT-006000007981,PT-001000000449,Gorzura GmbH renewal,Existing Customer - Replacement,Closed Won,6900,2026-10-25,2026-10-22,
+PT-006000008023,PT-001000001239,Ravtolo new business,New Customer,Closed Won,149800,2025-12-04,2025-12-04,2026-12-04
+PT-006000008024,PT-001000001239,Ravtolo renewal,Existing Customer - Replacement,Closed Won,189000,2026-12-04,2026-12-03,
+PT-006000008079,PT-001000000942,Nexlina new business,New Customer,Closed Won,114100,2026-01-16,2026-01-16,2027-01-16
+PT-006000008080,PT-001000000942,Nexlina renewal,Existing Customer - Replacement,Negotiation/Review,187300,2027-01-16,2026-12-14,
+PT-006000008117,PT-001000000562,Istvenao new business,New Customer,Closed Won,3000,2026-01-24,2026-01-24,2027-01-24
+PT-006000008174,PT-001000001068,Oskmeko GmbH new business,New Customer,Closed Won,90200,2025-11-02,2025-11-02,2026-11-02
+PT-006000008210,PT-001000000596,Jovzurax SAS new business,New Customer,Closed Won,3000,2025-10-23,2025-10-23,2026-10-23
+PT-006000008211,PT-001000000596,Jovzurax SAS renewal,Existing Customer - Replacement,Closed Lost,3000,2026-10-23,2026-09-22,
+PT-006000008415,PT-001000001809,Zenvenax Ltd new business,New Customer,Prospecting,5100,2026-04-25,2026-02-11,
+PT-006000008441,PT-001000001116,Peltivao new business,New Customer,Proposal/Price Quote,7500,2026-12-10,2026-09-28,
+PT-006000008453,PT-001000001341,Signimais SAS new business,New Customer,Closed Won,7700,2025-12-11,2025-11-24,2026-12-11
+PT-006000008470,PT-001000000818,Mircosa new business,New Customer,Closed Won,10500,2026-01-29,2026-01-07,2027-01-29
+PT-006000008543,PT-001000000168,Corlinais new business,New Customer,Negotiation/Review,3000,2027-01-06,2026-11-29,
+PT-006000008554,PT-001000000802,Lumstra new business,New Customer,Qualification,78600,2026-12-09,2026-10-13,
+PT-006000008616,PT-001000001131,Pracosao Ltd new business,New Customer,Qualification,8900,2027-02-12,2026-12-05,
+PT-006000008727,PT-001000001810,Zenzurais new business,New Customer,Prospecting,14300,2026-10-31,2026-06-21,
+PT-006000008770,PT-001000000158,Calvenax new business,New Customer,Prospecting,24000,2027-02-23,2026-11-19,
+PT-006000008802,PT-001000000531,Istferais new business,New Customer,Qualification,181500,2027-01-31,2026-12-19,
+PT-006000008928,PT-001000001617,Villinao new business,New Customer,Closed Won,3000,2026-02-03,2025-12-22,2027-02-03
+PT-006000008938,PT-001000001617,Villinao renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-03,2026-11-29,
+PT-006000009029,PT-001000000132,Calloria SAS new business,New Customer,Proposal/Price Quote,4100,2027-01-07,2026-11-19,
+PT-006000009075,PT-001000000044,Arizura Ltd new business,New Customer,Negotiation/Review,16300,2026-12-25,2026-12-22,
+PT-006000009089,PT-001000000304,Fendexais SAS new business,New Customer,Qualification,15700,2027-02-13,2026-11-26,
+PT-006000009147,PT-001000001500,Trizurax GmbH new business,New Customer,Prospecting,55800,2026-12-28,2026-08-22,
+PT-006000009151,PT-001000000964,Nextiva Ltd new business,New Customer,Closed Won,10300,2026-01-03,2025-12-12,2027-01-03
+PT-006000009156,PT-001000000964,Nextiva Ltd renewal,Existing Customer - Replacement,Negotiation/Review,14700,2027-01-03,2026-12-17,
+PT-006000009160,PT-001000000174,Cormeko SAS new business,New Customer,Proposal/Price Quote,74900,2026-12-23,2026-10-07,
+PT-006000009162,PT-001000001792,Zenpexa SAS new business,New Customer,Prospecting,3000,2027-01-08,2026-11-12,
+PT-006000009165,PT-001000000747,Lordexa SAS new business,New Customer,Closed Won,8900,2026-01-11,2025-12-07,2027-01-11
+PT-006000009167,PT-001000000747,Lordexa SAS renewal,Existing Customer - Replacement,Negotiation/Review,14800,2027-01-11,2026-12-20,
+PT-006000009311,PT-001000000889,Montolo new business,New Customer,Qualification,3000,2026-02-07,2025-11-13,
+PT-006000009325,PT-001000000625,Junvantao new business,New Customer,Prospecting,30700,2027-02-02,2026-07-27,
+PT-006000009341,PT-001000001739,Yarferais SAS new business,New Customer,Prospecting,3000,2026-11-24,2026-09-20,
+PT-006000009399,PT-001000001142,Pramora new business,New Customer,Closed Won,20900,2025-12-20,2025-10-01,2026-12-20
+PT-006000009408,PT-001000001142,Pramora renewal,Existing Customer - Replacement,Closed Won,27400,2026-12-20,2026-11-09,
+PT-006000009419,PT-001000000203,Dordexax new business,New Customer,Qualification,52000,2027-01-08,2026-10-18,
+PT-006000009428,PT-001000000670,Karvenais new business,New Customer,Prospecting,3000,2027-01-12,2026-09-28,
+PT-006000009663,PT-001000001637,Viltivao new business,New Customer,Prospecting,21000,2027-01-25,2026-10-26,
+PT-006000009701,PT-001000000331,Fentolox SAS new business,New Customer,Prospecting,35700,2027-03-15,2026-12-12,
+PT-006000009710,PT-001000000904,Nallinais SL new business,New Customer,Prospecting,3000,2027-03-14,2026-12-14,
+PT-006000009711,PT-001000001037,Orinima new business,New Customer,Closed Won,37600,2026-02-09,2026-01-18,2027-02-09
+PT-006000009713,PT-001000001037,Orinima renewal,Existing Customer - Replacement,Negotiation/Review,36700,2027-02-09,2026-12-16,
+PT-006000009727,PT-001000000510,Hulstra GmbH new business,New Customer,Prospecting,110400,2027-03-09,2026-11-24,
+PT-006000009731,PT-001000001343,Sigpexa new business,New Customer,Closed Won,3000,2025-12-21,2025-12-17,2026-12-21
+PT-006000009739,PT-001000001343,Sigpexa renewal,Existing Customer - Replacement,Closed Won,3000,2026-12-21,2026-12-20,
+PT-006000009788,PT-001000001283,Rudvenao SAS new business,New Customer,Qualification,20400,2027-01-23,2026-11-30,
+PT-006000009806,PT-001000001135,Pradexao GmbH new business,New Customer,Proposal/Price Quote,42400,2026-05-30,2026-04-11,
+PT-006000009817,PT-001000001138,Pralina new business,New Customer,Prospecting,62600,2027-03-25,2026-12-22,
+PT-006000009864,PT-001000000509,Hulpexao new business,New Customer,Closed Won,3000,2026-02-06,2025-12-17,2027-02-06
+PT-006000009880,PT-001000000509,Hulpexao renewal,Existing Customer - Replacement,Negotiation/Review,3000,2027-02-06,2026-12-05,
+PT-006000009973,PT-001000000358,Firnimax SAS new business,New Customer,Closed Won,3100,2025-12-20,2025-12-06,2026-12-20
+PT-006000009977,PT-001000000358,Firnimax SAS renewal,Existing Customer - Replacement,Closed Won,3000,2026-12-20,2026-12-17,
+PT-006000010031,PT-001000000149,Calstrais new business,New Customer,Prospecting,3000,2026-08-21,2026-04-02,
+PT-006000010117,PT-001000000352,Firmekox new business,New Customer,Qualification,50600,2026-12-30,2026-10-18,
+PT-006000010134,PT-001000001228,Ravmorao SAS new business,New Customer,Proposal/Price Quote,3400,2026-12-23,2026-12-13,
+PT-006000010171,PT-001000000654,Karrionis SAS new business,New Customer,Closed Won,3000,2025-12-06,2025-11-16,2026-12-06
+PT-006000010179,PT-001000000654,Karrionis SAS renewal,Existing Customer - Replacement,Closed Won,3000,2026-12-06,2026-11-26,
+PT-006000010200,PT-001000000965,Nextivais SAS new business,New Customer,Closed Won,67000,2025-12-13,2025-12-08,2026-12-13
+PT-006000010243,PT-001000000606,Junlinais new business,New Customer,Qualification,3000,2027-03-11,2026-12-08,
+PT-006000010247,PT-001000001307,Selpexa new business,New Customer,Proposal/Price Quote,42200,2026-07-19,2026-06-03,
+PT-006000010272,PT-001000000822,Mirdexao new business,New Customer,Qualification,3000,2026-07-06,2026-05-25,
+PT-006000010280,PT-001000000639,Karlinao SAS new business,New Customer,Closed Won,3000,2025-11-05,2025-09-28,2026-11-05
+PT-006000010283,PT-001000000639,Karlinao SAS renewal,Existing Customer - Replacement,Closed Lost,3600,2026-11-05,2026-11-03,
+PT-006000010345,PT-001000001700,Wexlina new business,New Customer,Closed Won,3000,2025-11-16,2025-11-11,2026-11-16
+PT-006000010356,PT-001000001700,Wexlina renewal,Existing Customer - Replacement,Closed Won,3000,2026-11-16,2026-10-18,
+PT-006000010395,PT-001000000769,Lortiva SAS new business,New Customer,Prospecting,47900,2026-12-26,2026-11-17,
+PT-006000010415,PT-001000000915,Nalpexais new business,New Customer,Qualification,3000,2027-02-26,2026-12-09,
+PT-006000010432,PT-001000000332,Fenvantais new business,New Customer,Closed Won,41300,2026-02-12,2026-02-09,2027-02-12
+PT-006000010447,PT-001000000335,Fenzura SAS new business,New Customer,Prospecting,61100,2027-02-16,2026-11-06,
+PT-006000010455,PT-001000001063,Oskferax new business,New Customer,Closed Won,3000,2025-11-03,2025-10-14,2026-11-03
+PT-006000010478,PT-001000001063,Oskferax renewal,Existing Customer - Replacement,Closed Won,3000,2026-11-03,2026-10-06,
+PT-006000010536,PT-001000000979,Nordexao new business,New Customer,Negotiation/Review,7200,2027-01-12,2026-12-11,
+PT-006000010563,PT-001000000342,Firdexais new business,New Customer,Closed Won,45900,2025-12-14,2025-11-17,2026-12-14
+PT-006000010572,PT-001000000342,Firdexais renewal,Existing Customer - Replacement,Closed Lost,34400,2026-12-14,2026-12-12,
+PT-006000010636,PT-001000001521,Ulmnimais new business,New Customer,Prospecting,18200,2027-01-17,2026-12-20,
+PT-006000010727,PT-001000001114,Peltiva new business,New Customer,Prospecting,21600,2027-02-18,2026-12-02,
+PT-006000010781,PT-001000001537,Ulmzurais new business,New Customer,Prospecting,4100,2026-11-11,2026-09-13,
+PT-006000010827,PT-001000001083,Oskvantais SAS new business,New Customer,Prospecting,3000,2027-01-24,2026-10-12,
+PT-006000010886,PT-001000000144,Calpexa SAS new business,New Customer,Closed Won,32500,2025-12-22,2025-12-22,2026-12-22
+PT-006000010901,PT-001000000144,Calpexa SAS renewal,Existing Customer - Replacement,Closed Won,29400,2026-12-22,2026-12-20,
+PT-006000010909,PT-001000001085,Oskzura new business,New Customer,Proposal/Price Quote,3100,2027-01-13,2026-11-16,
+PT-006000010950,PT-001000001014,Norvantais GmbH new business,New Customer,Proposal/Price Quote,3000,2027-01-24,2026-11-24,
+PT-006000010982,PT-001000000610,Junmekox SAS new business,New Customer,Prospecting,3000,2027-01-03,2026-09-28,
+PT-006000011031,PT-001000001373,Solnima new business,New Customer,Closed Won,3000,2025-12-30,2025-11-20,2026-12-30
+PT-006000011041,PT-001000000256,Drutolois new business,New Customer,Prospecting,4200,2027-02-03,2026-11-28,
+PT-006000011056,PT-001000001230,Ravnimax SAS new business,New Customer,Qualification,4300,2027-01-17,2026-10-30,
+PT-006000011127,PT-001000001459,Tortolois new business,New Customer,Qualification,109200,2026-11-16,2026-08-28,
+PT-006000011138,PT-001000000878,Monpexa SAS new business,New Customer,Qualification,112600,2027-01-25,2026-12-07,
+PT-006000011157,PT-001000000945,Nexloria SAS new business,New Customer,Prospecting,3600,2027-02-15,2026-11-21,
+PT-006000011197,PT-001000000910,Nalmora SAS new business,New Customer,Qualification,23700,2026-11-18,2026-09-30,
+PT-006000011440,PT-001000001046,Oristrais SAS new business,New Customer,Qualification,3000,2027-03-15,2026-12-21,
+PT-006000011531,PT-001000001024,Oridexao new business,New Customer,Prospecting,18700,2027-02-05,2026-10-24,
+PT-006000011586,PT-001000000860,Mondexax new business,New Customer,Prospecting,95100,2026-11-19,2026-09-18,
+PT-006000011601,PT-001000001770,Zencosa new business,New Customer,Prospecting,10700,2027-02-24,2026-11-29,
+PT-006000011681,PT-001000000441,Gortoloo GmbH new business,New Customer,Qualification,3000,2026-12-30,2026-11-13,
+PT-006000011729,PT-001000000384,Galferao new business,New Customer,Prospecting,48200,2026-06-30,2026-05-01,
+PT-006000011747,PT-001000000473,Halriono new business,New Customer,Prospecting,3000,2026-10-15,2026-07-25,
+PT-006000011829,PT-001000000499,Hullinax SAS new business,New Customer,Proposal/Price Quote,145500,2026-12-07,2026-11-09,
+PT-006000011954,PT-001000000483,Halvantax new business,New Customer,Prospecting,3000,2027-03-19,2026-12-13,
+PT-006000011974,PT-001000000244,Drumekox SAS new business,New Customer,Prospecting,3000,2027-03-02,2026-12-15,
+PT-006000011993,PT-001000000695,Kelstrao new business,New Customer,Prospecting,88200,2027-02-08,2026-12-07,
+PT-006000012030,PT-001000001777,Zenlinais new business,New Customer,Prospecting,3000,2026-08-18,2026-05-07,
+PT-006000012111,PT-001000000939,Nexfera SAS new business,New Customer,Qualification,3000,2027-01-31,2026-12-01,
+PT-006000012122,PT-001000000058,Balmeko new business,New Customer,Qualification,19800,2027-01-30,2026-11-07,
+PT-006000012283,PT-001000000541,Istmora new business,New Customer,Negotiation/Review,3000,2027-01-14,2026-12-01,
+PT-006000012304,PT-001000000691,Kelpexais Ltd new business,New Customer,Prospecting,4200,2027-01-19,2026-10-03,
+PT-006000012353,PT-001000000169,Corlinao Ltd new business,New Customer,Qualification,16000,2027-02-19,2026-12-20,
+PT-006000012433,PT-001000000668,Karvantax new business,New Customer,Qualification,3000,2027-01-31,2026-11-19,
+PT-006000012461,PT-001000000222,Dorstrax new business,New Customer,Prospecting,8300,2027-01-31,2026-12-01,
+PT-006000012518,PT-001000001022,Oricosax new business,New Customer,Prospecting,55700,2026-12-11,2026-09-04,
+PT-006000012559,PT-001000001582,Venloria SAS new business,New Customer,Qualification,9600,2027-01-05,2026-11-22,
+PT-006000012589,PT-001000001360,Solcosao new business,New Customer,Prospecting,41100,2026-12-28,2026-09-14,
+PT-006000012655,PT-001000001633,Vilriono SAS new business,New Customer,Prospecting,4300,2026-12-22,2026-09-24,
+PT-006000012701,PT-001000001280,Rudvantax new business,New Customer,Prospecting,41200,2026-12-28,2026-09-11,
+PT-006000012716,PT-001000000073,Baltolo new business,New Customer,Prospecting,26400,2027-01-23,2026-11-16,
+PT-006000012741,PT-001000001730,Wexvenao new business,New Customer,Negotiation/Review,5900,2026-12-24,2026-11-20,
+PT-006000012820,PT-001000001178,Quilina SL new business,New Customer,Prospecting,3000,2027-01-25,2026-12-08,
+PT-006000012859,PT-001000000564,Istzurais new business,New Customer,Qualification,33900,2027-02-14,2026-12-18,
+PT-006000012869,PT-001000000259,Druvantais SAS new business,New Customer,Negotiation/Review,47500,2026-12-07,2026-06-24,
+PT-006000012870,PT-001000001550,Urbmorao SAS new business,New Customer,Prospecting,43200,2026-12-15,2026-07-19,
+PT-006000012956,PT-001000001059,Oskdexa new business,New Customer,Prospecting,3300,2026-09-29,2026-07-03,
+PT-006000013099,PT-001000001260,Rudloriax new business,New Customer,Negotiation/Review,28000,2026-12-07,2026-11-04,
+PT-006000013167,PT-001000001696,Wexdexao new business,New Customer,Prospecting,3000,2027-02-05,2026-11-20,
+PT-006000013209,PT-001000000862,Monferais SAS new business,New Customer,Prospecting,79800,2026-12-24,2026-11-01,
+PT-006000013236,PT-001000000437,Gorrion SAS new business,New Customer,Prospecting,4600,2026-08-20,2026-02-17,
+PT-006000013324,PT-001000001599,Ventivax Ltd new business,New Customer,Negotiation/Review,4800,2027-01-07,2026-12-22,
+PT-006000013416,PT-001000001751,Yarnima new business,New Customer,Prospecting,12500,2027-01-14,2026-10-05,
+PT-006000013474,PT-001000000308,Fenloria new business,New Customer,Proposal/Price Quote,69800,2026-11-24,2026-10-12,
+PT-006000013499,PT-001000001108,Pelpexais SAS new business,New Customer,Prospecting,5100,2026-12-12,2026-09-08,
+PT-006000013527,PT-001000000538,Istmekois new business,New Customer,Qualification,109300,2026-05-17,2026-01-28,
+PT-006000013695,PT-001000000671,Karvenax SAS new business,New Customer,Qualification,87800,2026-12-11,2026-09-18,
+PT-006000013762,PT-001000001472,Trifera SAS new business,New Customer,Prospecting,30300,2026-08-02,2026-04-12,
+PT-006000013820,PT-001000000859,Mondexais SAS new business,New Customer,Proposal/Price Quote,15200,2027-01-09,2026-11-28,
+PT-006000013885,PT-001000001745,Yarloriais new business,New Customer,Negotiation/Review,3000,2026-08-12,2026-07-31,
+PT-006000014084,PT-001000000661,Kartivao new business,New Customer,Prospecting,32100,2027-01-02,2026-10-21,
+PT-006000014088,PT-001000000644,Karmeko SAS new business,New Customer,Qualification,50800,2027-02-09,2026-09-17,
+PT-006000014141,PT-001000001618,Villinax SAS new business,New Customer,Qualification,3000,2027-02-17,2026-12-04,
+PT-006000014175,PT-001000001344,Sigpexao new business,New Customer,Prospecting,27800,2027-02-09,2026-07-24,
+PT-006000014192,PT-001000000941,Nexferao new business,New Customer,Qualification,66500,2027-02-04,2026-12-04,
+PT-006000014276,PT-001000000658,Karstrax GmbH new business,New Customer,Prospecting,3000,2026-11-04,2026-07-30,
+PT-006000014329,PT-001000001683,Vorvanta SAS new business,New Customer,Prospecting,3000,2026-12-04,2026-08-27,
+PT-006000014371,PT-001000000119,Bexzurao SAS new business,New Customer,Prospecting,103700,2026-12-17,2026-09-19,
+PT-006000014387,PT-001000000224,Dortivais Ltd new business,New Customer,Negotiation/Review,4600,2026-12-14,2026-11-24,
+PT-006000014466,PT-001000000147,Calpexax SAS new business,New Customer,Qualification,3000,2027-01-16,2026-10-13,
+PT-006000014497,PT-001000000629,Junzurao new business,New Customer,Proposal/Price Quote,10400,2027-01-30,2026-10-27,
+PT-006000014588,PT-001000001654,Vordexais new business,New Customer,Qualification,3000,2026-12-27,2026-09-29,
+PT-006000014595,PT-001000000713,Levlina SAS new business,New Customer,Prospecting,109900,2027-01-27,2026-11-25,
+PT-006000014788,PT-001000001648,Vilzurax new business,New Customer,Prospecting,4300,2027-01-25,2026-08-27,
+PT-006000014807,PT-001000000989,Normora GmbH new business,New Customer,Qualification,3000,2026-11-20,2026-07-26,
+PT-006000014876,PT-001000001375,Solnimax new business,New Customer,Prospecting,8300,2027-01-19,2026-10-08,
+PT-006000014952,PT-001000000504,Hulmora GmbH new business,New Customer,Qualification,38800,2027-01-28,2026-10-22,
+PT-006000015006,PT-001000000415,Galvena new business,New Customer,Prospecting,27600,2027-03-19,2026-12-03,
+PT-006000015014,PT-001000001642,Vilvantais new business,New Customer,Qualification,50800,2027-02-27,2026-12-19,
+PT-006000015045,PT-001000001194,Quirion new business,New Customer,Qualification,15800,2027-02-06,2026-12-22,
+PT-006000015072,PT-001000000401,Galrionx Ltd new business,New Customer,Prospecting,7800,2026-09-26,2026-05-02,
+PT-006000015076,PT-001000000370,Firtivax new business,New Customer,Proposal/Price Quote,3000,2026-12-15,2026-11-07,
+PT-006000015126,PT-001000000378,Firzurais SAS new business,New Customer,Prospecting,51300,2027-01-31,2026-12-04,
+PT-006000015229,PT-001000001347,Sigstra new business,New Customer,Proposal/Price Quote,11000,2027-01-18,2026-12-05,
+PT-006000015246,PT-001000000679,Kelferais new business,New Customer,Qualification,3000,2027-03-04,2026-11-24,
+PT-006000015322,PT-001000001091,Peldexais SAS new business,New Customer,Negotiation/Review,12900,2025-11-27,2025-09-14,
+PT-006000015354,PT-001000000757,Lormekois SAS new business,New Customer,Qualification,4300,2026-09-12,2026-07-17,
