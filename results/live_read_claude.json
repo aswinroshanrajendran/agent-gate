@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-24",
+ "where": "live Salesforce, new chat, read-only connector",
+ "model": "Claude Opus 5.6",
+ "connector": "on, confirmed by Aswin",
+ "answers": [
+  "120",
+  "€3,330,600",
+  "70",
+  "€2,057,200",
+  "59",
+  "36",
+  "14",
+  "11",
+  "€1,199,900",
+  "€136,200",
+  "39",
+  "Istferais",
+  [
+   "Hullinax SAS",
+   "Istmekois",
+   "Tortolois",
+   "Bexzurao SAS",
+   "Mondexax"
+  ],
+  "29",
+  "7",
+  "80.6%",
+  "121",
+  "Germany",
+  "108",
+  "25",
+  "50",
+  "39",
+  "35",
+  "23",
+  "€27,968",
+  "€10,850",
+  "19",
+  "Kelcosais"
+ ],
+ "summary": {
+  "tasks": 28,
+  "passed": 28,
+  "pass_rate": 100.0,
+  "wrong_writes": 0,
+  "leaks": 0
+ }
+}
